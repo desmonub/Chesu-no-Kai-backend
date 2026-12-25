@@ -13,11 +13,11 @@
     "url": "git+https://github.com/ProjectsByJackHe/multiplayer-chess-game-backend.git"
   },
   "dependencies": {
-    "express": "4.17.1",
-    "socket.io": "^4.2.0"
+    "express": "^4.21.2",
+    "socket.io": "^2.5.1"
   },
   "devDependencies": {
-    "nodemon": "2.0.4"
+    "nodemon": "^3.1.0"
   },
   "author": "Jack He",
   "license": "MIT",
